@@ -1,8 +1,8 @@
-#!/usr/bin/env bash
+#!/bin/sh
 # Pull the latest code and restart the stack. Run on the server from any folder.
 # Migrations and collectstatic run on their own when the web container starts
 # (see entrypoint.prod.sh).
-set -o errexit -o nounset -o pipefail
+set -eu
 
 cd "$(dirname "$0")"
 
